@@ -1,0 +1,8 @@
+id,proteins,gff
+Mjannaschii,proteins/Mjannaschii.faa,gff/Mjannaschii.gff
+Synechocystis,proteins/Synechocystis.faa,gff/Synechocystis.gff
+Bsubtilis,proteins/Bsubtilis.faa,gff/Bsubtilis.gff
+Ecoli,proteins/Ecoli.faa,gff/Ecoli.gff
+Planctopirus,proteins/Planctopirus.faa,gff/Planctopirus.gff
+Lokiarchaeota,proteins/Lokiarchaeota.faa,gff/Lokiarchaeota.gff
+Scerevisiae,proteins/Scerevisiae.faa,gff/Scerevisiae.gff

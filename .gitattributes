@@ -1,0 +1,2 @@
+# Preserve the original formatting of generated PfamScan reports
+data/example/pfam/*.out -whitespace

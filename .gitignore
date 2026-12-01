@@ -1,0 +1,19 @@
+# Nextflow
+.nextflow*
+work/
+results/
+
+# Local input files
+data/*.local.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Old development artifacts
+dom_archflow_v2_phylo_module.zip
+dom_archflow_v2_phylo_module/
